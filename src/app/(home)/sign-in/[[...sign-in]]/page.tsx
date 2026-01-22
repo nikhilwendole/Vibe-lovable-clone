@@ -25,5 +25,5 @@ const Page = () => {
         </div>
     )
 }
-///sign in  page
+/// feature of sign in option
 export default Page;   
